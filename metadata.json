@@ -1,0 +1,10 @@
+{
+  "name": "ระบบลงเวลาปฏิบัติงาน โรงเรียนบ้านลำดวน",
+  "description": "School staff attendance and leave management system.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

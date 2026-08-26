@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>ระบบลงเวลาปฏิบัติงาน โรงเรียนบ้านลำดวน</title>
+    <script>
+      (function() {
+        var ua = navigator.userAgent || navigator.vendor || window.opera;
+        var isLine = (ua.indexOf("Line") > -1);
+        var isFB = (ua.indexOf("FBAN") > -1) || (ua.indexOf("FBAV") > -1) || (ua.indexOf("Instagram") > -1);
+        var isAndroid = (ua.indexOf("Android") > -1);
+
+        // 1. LINE - Auto redirect using parameter
+        if (isLine) {
+          if (window.location.search.indexOf("openExternalBrowser=1") === -1) {
+            var sep = window.location.search ? "&" : "?";
+            window.location.href = window.location.href + sep + "openExternalBrowser=1";
+            return;
+          }
+        }
+        
+        // 2. Facebook/IG on Android - Auto redirect using Intent
+        if (isFB && isAndroid) {
+          var domain = window.location.host;
+          var path = window.location.pathname + window.location.search + window.location.hash;
+          var scheme = window.location.protocol.replace(':', '');
+          var intentUrl = "intent://" + domain + path + "#Intent;scheme=" + scheme + ";package=com.android.chrome;end;";
+          window.location.href = intentUrl;
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

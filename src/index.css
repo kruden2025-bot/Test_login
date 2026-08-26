@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Prompt", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  
+  /* Primary: #0F4C81 */
+  --color-indigo-50: #f0f5fa;
+  --color-indigo-100: #dbe8f3;
+  --color-indigo-200: #bbd4e7;
+  --color-indigo-300: #8bbbd7;
+  --color-indigo-400: #559bc4;
+  --color-indigo-500: #327eb0;
+  --color-indigo-600: #0F4C81;
+  --color-indigo-700: #17436b;
+  --color-indigo-800: #163959;
+  --color-indigo-900: #15314c;
+  --color-indigo-950: #0f2034;
+
+  /* Map primary to blue as well just in case */
+  --color-blue-50: var(--color-indigo-50);
+  --color-blue-100: var(--color-indigo-100);
+  --color-blue-200: var(--color-indigo-200);
+  --color-blue-300: var(--color-indigo-300);
+  --color-blue-400: var(--color-indigo-400);
+  --color-blue-500: var(--color-indigo-500);
+  --color-blue-600: var(--color-indigo-600);
+  --color-blue-700: var(--color-indigo-700);
+  --color-blue-800: var(--color-indigo-800);
+  --color-blue-900: var(--color-indigo-900);
+  --color-blue-950: var(--color-indigo-950);
+
+  /* Accent: #FF8C00 */
+  --color-orange-50: #fff8eb;
+  --color-orange-100: #ffebd6;
+  --color-orange-200: #ffd3a8;
+  --color-orange-300: #ffb570;
+  --color-orange-400: #ff9133;
+  --color-orange-500: #FF8C00;
+  --color-orange-600: #e67500;
+  --color-orange-700: #bf5b00;
+  --color-orange-800: #994800;
+  --color-orange-900: #7d3c05;
+  --color-orange-950: #451d00;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #0f172a;
+}
